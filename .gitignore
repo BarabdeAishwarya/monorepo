@@ -1,0 +1,10 @@
+# Bazel
+bazel-*
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+build/
